@@ -1,0 +1,256 @@
+/* Home Page Styling */
+.home {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+}
+
+/* First Section */
+.home .first {
+  text-align: center;
+  padding: 4rem 2rem;
+  animation: fadeInDown 0.8s ease;
+}
+
+.home .first h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.home .first h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  opacity: 0.95;
+}
+
+.home .first p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 1rem auto;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.first-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.first-buttons a {
+  text-decoration: none;
+}
+
+.first-buttons button {
+  background-color: #fff;
+  color: #667eea;
+  border: none;
+  padding: 0.8rem 2rem;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.first-buttons button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  background-color: #f0f0f0;
+}
+
+/* About Me Section */
+.home .aboutme {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 3rem 2rem;
+  margin: 2rem 0;
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.home .aboutme h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.home .aboutme p {
+  font-size: 1rem;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto;
+  opacity: 0.95;
+}
+
+/* Skills Section */
+.home .skills {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.home .skills h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  font-weight: 700;
+}
+
+.allskill {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.allskill span {
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 600;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.allskill span:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-color: rgba(255, 255, 255, 0.6);
+  transform: scale(1.05);
+}
+
+/* Project Section */
+.home .project {
+  background-color: rgba(0, 0, 0, 0.1);
+  padding: 3rem 2rem;
+  margin: 2rem 0;
+  text-align: center;
+}
+
+.home .project h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  font-weight: 700;
+}
+
+.project-card {
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 2rem;
+  border-radius: 15px;
+  max-width: 600px;
+  margin: 0 auto;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.project-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.project-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  opacity: 0.95;
+}
+
+.project-card a {
+  text-decoration: none;
+}
+
+.project-card button {
+  background-color: #fff;
+  color: #667eea;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.project-card button:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  background-color: rgba(0, 0, 0, 0.2);
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin-top: 2rem;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .home .first h1 {
+    font-size: 2rem;
+  }
+
+  .home .first h2 {
+    font-size: 1.2rem;
+  }
+
+  .home .first p {
+    font-size: 0.95rem;
+  }
+
+  .first-buttons {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .first-buttons button {
+    width: 100%;
+  }
+
+  .home .aboutme,
+  .home .skills,
+  .home .project {
+    padding: 2rem 1rem;
+  }
+
+  .home .skills h2,
+  .home .project h2,
+  .home .aboutme h2 {
+    font-size: 1.5rem;
+  }
+
+  .allskill {
+    gap: 0.8rem;
+  }
+
+  .allskill span {
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+  }
+}

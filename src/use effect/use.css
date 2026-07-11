@@ -1,0 +1,100 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background:
+    radial-gradient(circle at 12% 14%, rgba(255, 0, 110, 0.32), transparent 28%),
+    radial-gradient(circle at 88% 18%, rgba(58, 134, 255, 0.34), transparent 30%),
+    radial-gradient(circle at 18% 88%, rgba(255, 190, 11, 0.35), transparent 28%),
+    radial-gradient(circle at 82% 82%, rgba(6, 214, 160, 0.34), transparent 28%),
+    linear-gradient(135deg, #fff7d6 0%, #f4e8ff 35%, #dff7ff 68%, #e9ffe8 100%);
+  color: #201a35;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.joke-card {
+  width: min(680px, 100%);
+  padding: 34px;
+  border: 2px solid rgba(255, 255, 255, 0.78);
+  border-radius: 8px;
+  background:
+    linear-gradient(#ffffff, #ffffff) padding-box,
+    linear-gradient(135deg, #ff006e, #ffbe0b, #06d6a0, #3a86ff) border-box;
+  box-shadow:
+    0 26px 70px rgba(75, 35, 120, 0.2),
+    0 8px 20px rgba(255, 0, 110, 0.12);
+  backdrop-filter: blur(10px);
+}
+
+.joke-label {
+  margin: 0;
+  width: fit-content;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ff006e, #ffbe0b);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  box-shadow: 0 10px 25px rgba(255, 0, 110, 0.22);
+}
+
+.joke-setup,
+.joke-punchline {
+  margin: 0;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+.joke-setup {
+  margin-top: 14px;
+  font-size: clamp(28px, 5vw, 44px);
+  color: #201a35;
+}
+
+.joke-punchline {
+  margin-top: 22px;
+  padding: 22px;
+  border: 0;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #3a86ff 0%, #06d6a0 100%);
+  color: #ffffff;
+  font-size: clamp(22px, 4vw, 34px);
+  box-shadow: 0 18px 35px rgba(58, 134, 255, 0.26);
+}
+
+.loading-title {
+  margin: 0;
+  padding: 22px 34px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #ff006e, #8338ec, #3a86ff);
+  box-shadow: 0 18px 50px rgba(131, 56, 236, 0.26);
+  color: #ffffff;
+  font-size: 26px;
+}
+
+@media (max-width: 520px) {
+  #root {
+    padding: 16px;
+  }
+
+  .joke-card {
+    padding: 24px;
+  }
+
+  .joke-punchline {
+    padding: 18px;
+  }
+}
